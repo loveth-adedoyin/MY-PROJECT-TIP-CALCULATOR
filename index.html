@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PROJECT-TIP CALCULATOR</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>SPLI<br />TTER</h1>
+
+    <div class="cont">
+      <div class="left">
+        <label for="amount" style="display: block">Bill</label>
+        <div class="bill-input-cont">
+          <input type="text" placeholder="0" class="redi" autocomplete="off" />
+          <span class="red">$</span>
+        </div>
+
+        <div class="tip">
+          <p>Select Tip %</p>
+          <div class="boxes">
+            <botton id="btn1">5%</botton>
+            <botton id="btn2">10%</botton>
+            <botton id="btn3">15%</botton>
+            <botton id="btn4">25%</botton>
+            <botton id="btn5">50%</botton>
+            <input type="text" placeholder="Custom" class="custom" />
+          </div>
+        </div>
+
+        <div class="people">
+          <label for="people" id="No" style="display: block"
+            >Number of People</label
+          >
+          <div class="human">
+            <input type="text" placeholder="0" class="pp" autocomplete="off"/>
+            <img src="./images/icon-person.svg" alt="person" />
+          </div>
+        </div>
+      </div>
+
+      <div class="right">
+        <div class="t1">
+            <div>
+
+                <h1>Tip Amount</h1>
+                <p>/person</p>
+            </div>
+        <p id="price" class="tipAmount">$0.00</p> 
+        </div> 
+
+        <div class="t1">
+            <div>
+
+                <h1>Total Amount</h1>
+                <p>/person</p>
+            </div>
+        <p id="price" class="totalAmount">$0.00</p> 
+        </div>
+        
+        <div class="reset">
+        <botton class="resetbtn">RESET</botton>
+        </div>
+
+
+      </div>
+
+      </div>
+        
+        
+      </div>
+
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
