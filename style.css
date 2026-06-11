@@ -171,3 +171,72 @@ label {
   font-size: 18px;
   border-radius: 3px;
 }
+@media screen and (max-width: 768px) {
+  .cont {
+    width: min(100%, 700px);
+    flex-direction: column;
+    gap: 20px;
+    height: auto;
+    padding: 24px;
+  }
+
+  .left {
+    width: 100%;
+  }
+
+  .boxes {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .boxes button,
+  .boxes botton,
+  .custom {
+    width: 100%;
+  }
+
+  .right {
+    width: 100%;
+    height: auto;
+  }
+
+  .resetbtn {
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 375px) {
+  body {
+    gap: 16px;
+  }
+
+  .cont {
+    padding: 18px;
+  }
+
+  .boxes {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .boxes button,
+  .boxes botton,
+  .custom {
+    width: 100%;
+  }
+
+  .tip,
+  .people {
+    margin-top: 16px;
+  }
+
+  .t1 h1 {
+    font-size: 12px;
+  }
+
+  .t1 p {
+    font-size: 9px;
+  }
+
+  #price {
+    font-size: 24px;
+  }
+}
